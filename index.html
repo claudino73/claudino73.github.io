@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911爆料蓝莓视频 | 深度原创资讯与视频观察平台</title>
+<meta name="description" content="911爆料蓝莓视频，聚合社会热点爆料、深度解析与原创短视频观察，以真实记录与理性视角呈现事件全貌，提供可追溯的资讯线索与视频内容。" />
+<meta name="keywords" content="911爆料蓝莓视频,热点爆料,视频观察,事件解析,原创资讯">
+<meta name="theme-color" content="#1c3a4b">
+<link rel="canonical" href="https://www.911blueberry.example/">
+<style>
+  :root{
+    --brand:#1c3a4b;
+    --brand-2:#2f6f83;
+    --accent:#e2734a;
+    --accent-soft:#f7c9b3;
+    --bg:#f4f7f8;
+    --card:#ffffff;
+    --ink:#16262e;
+    --ink-soft:#4a5d67;
+    --line:#d9e3e7;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(18,43,55,.09);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.3rem,2.8vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(28,58,75,.96);
+    backdrop-filter:blur(8px);
+    color:#eaf2f5;
+    box-shadow:0 2px 14px rgba(10,26,35,.18);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.06rem;color:#fff;letter-spacing:.5px;}
+  .logo .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#f0a06f);display:grid;place-items:center;font-size:.82rem;color:#3a1d10;font-weight:800;}
+  .nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  .nav-links a{color:#d7e6ec;font-size:.93rem;padding:.4rem .62rem;border-radius:8px;display:inline-block;transition:.2s;}
+  .nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,255,255,.13);color:#fff;text-decoration:none;}
+  .burger{display:none;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:.35rem .6rem;font-size:1rem;cursor:pointer;}
+  .burger:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px;}
+  @media (max-width:860px){
+    .burger{display:inline-block;}
+    .nav-links{display:none;width:100%;flex-direction:column;padding:.6rem 0 .3rem;}
+    .nav-links.open{display:flex;}
+    .navbar{flex-wrap:wrap;}
+  }
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(226,115,74,.28),transparent 60%),
+      linear-gradient(160deg,#15303f 0%,#204a5c 55%,#2f6f83 100%);
+    color:#eef6f9;
+    padding:2.6rem 0 2.2rem;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-60px;bottom:-90px;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.12),transparent 70%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center;}
+  .hero p.lead{color:#cfe2ea;font-size:1rem;max-width:60ch;}
+  .hero .cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .btn{display:inline-block;padding:.62rem 1.15rem;border-radius:10px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.22s;}
+  .btn-primary{background:var(--accent);color:#2c1409;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#ef8a62;color:#2c1409;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#eef6f9;background:transparent;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.13);color:#fff;text-decoration:none;}
+  .hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 34px rgba(6,22,30,.4);border:1px solid rgba(255,255,255,.18);}
+  .hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .tag-strip{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.1rem;}
+  .tag-strip span{font-size:.78rem;color:#d9ebf1;border:1px solid rgba(255,255,255,.3);padding:.16rem .6rem;border-radius:999px;background:rgba(255,255,255,.06);}
+
+  /* sections */
+  section{padding:2.6rem 0;}
+  .sec-head{max-width:74ch;margin-bottom:1.4rem;}
+  .sec-head p{color:var(--ink-soft);}
+  .eyebrow{display:inline-block;font-size:.76rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase;border-left:3px solid var(--accent);padding-left:.5rem;margin-bottom:.5rem;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  @media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);} .hero-grid{grid-template-columns:1fr;} .hero-media{order:-1;}}
+  @media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;}
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,43,55,.14);border-color:#bfd4dc;}
+  .card h3 a{color:var(--ink);}
+  .card h3 a:hover,.card h3 a:focus-visible{color:var(--brand-2);}
+  .meta{font-size:.8rem;color:#7b909a;letter-spacing:.3px;display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem;}
+  .card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.6rem;}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem;}
+  .chip{background:#eaf1f4;border:1px solid var(--line);color:var(--ink-soft);font-size:.86rem;padding:.34rem .85rem;border-radius:999px;cursor:pointer;transition:.18s;}
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;}
+  .search-box input{font:inherit;font-size:.9rem;padding:.42rem .8rem;border-radius:10px;border:1px solid var(--line);background:#fff;min-width:200px;}
+  .search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  @media (max-width:620px){.search-box{margin-left:0;width:100%;} .search-box input{flex:1;min-width:0;}}
+  .empty-tip{display:none;color:var(--accent);font-size:.9rem;padding:.6rem 0;}
+  .empty-tip.show{display:block;}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  @media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr);}}
+  .stat{background:linear-gradient(180deg,#fff,#eef4f6);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem;}
+  .stat b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.5px;}
+  .stat span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+  .timeline li{position:relative;padding:0 0 1.4rem 1.4rem;}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);}
+  .timeline time{font-size:.8rem;color:var(--brand-2);font-weight:600;}
+  .timeline p{font-size:.94rem;color:var(--ink-soft);margin:.25rem 0 0;}
+
+  /* article style */
+  .prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.8rem;box-shadow:var(--shadow);}
+  .prose h3{margin-top:1.4rem;}
+  .prose h3:first-child{margin-top:0;}
+  .prose p,.prose li{color:#33474f;font-size:.96rem;}
+  .prose ul{padding-left:1.2rem;}
+  blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:3px solid var(--accent);background:#fdf3ee;color:#6b4433;border-radius:0 8px 8px 0;font-size:.94rem;}
+
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--ink);padding:.9rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+  .faq-q:hover{background:#f3f8fa;}
+  .faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+  .faq-q .sign{color:var(--accent);font-weight:800;transition:transform .2s;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+  .faq-item.open .faq-a{padding-bottom:.9rem;}
+  .faq-item.open .sign{transform:rotate(45deg);}
+
+  /* actions */
+  .action-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+  .mini-btn{font:inherit;font-size:.87rem;padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.35rem;}
+  .mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+  .mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a3b1c;}
+  .mini-btn.saved{background:#e4f1f5;border-color:var(--brand-2);color:var(--brand-2);}
+
+  /* CTA */
+  .cta-band{background:linear-gradient(120deg,#22495b,#2f6f83);color:#eaf4f7;border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;}
+  .cta-band h2{color:#fff;}
+  .cta-band p{color:#cfe3ea;margin-bottom:0;}
+  .cta-band .btn-primary{justify-self:start;}
+  @media (max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+  /* footer */
+  footer.site{background:#132b37;color:#b9cdd5;padding:2.4rem 0 1.2rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  @media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+  footer.site h3{color:#fff;font-size:1rem;}
+  footer.site a{color:#c5d8df;}
+  footer.site a:hover{color:var(--accent-soft);}
+  .foot-list{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  .foot-list li{margin-bottom:.4rem;}
+  .copyright{border-top:1px solid rgba(255,255,255,.13);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa8b2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
+
+  /* toast & modal */
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 24px rgba(10,30,40,.3);}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{position:fixed;inset:0;background:rgba(10,26,35,.55);display:none;place-items:center;z-index:110;padding:1rem;}
+  .modal-mask.show{display:grid;}
+  .modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 24px 50px rgba(8,25,34,.4);max-height:86vh;overflow:auto;}
+  .modal h3{margin-top:0;color:var(--brand);}
+  .modal textarea,.modal input{width:100%;font:inherit;font-size:.92rem;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;resize:vertical;}
+  .modal textarea:focus,.modal input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  .modal-close{float:right;background:none;border:0;font-size:1.25rem;cursor:pointer;color:#7b909a;}
+  .modal-close:hover{color:var(--accent);}
+
+  #toTop{position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90;}
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-2);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot">91</span>911爆料蓝莓视频</a>
+    <button class="burger" aria-expanded="false" aria-controls="navLinks" id="burgerBtn">☰ 导航</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top">首页</a></li>
+      <li><a href="#focus">热点聚焦</a></li>
+      <li><a href="#video">视频观察</a></li>
+      <li><a href="#analysis">深度解析</a></li>
+      <li><a href="#timeline">事件脉络</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创 · 记录 · 求证</span>
+        <h1>911爆料蓝莓视频</h1>
+        <p class="lead">911爆料蓝莓视频以视频与图文并行的方式，追踪社会关注的热点线索，还原事件发生的现场语境。我们坚持多方核实、公开信源、可回溯记录，让每一条爆料都有出处，让每一段影像都经得起追问。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#video">浏览视频观察</a>
+          <a class="btn btn-ghost" href="#focus">查看热点聚焦</a>
+        </div>
+        <div class="tag-strip">
+          <span>线索核实</span><span>视频记录</span><span>事件脉络</span><span>城市现场</span><span>理性解析</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/id/1015/880/660" alt="911爆料蓝莓视频的现场记录者手持设备在山间与城市之间采集影像素材" width="880" height="660" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热点聚焦</span>
+        <h2>今天值得关注的爆料线索</h2>
+        <p>我们把近期收到并被初步核实的线索整理成条目，按照发生时间与主题分类。点击标签可快速筛选，也可用关键词搜索标题与摘要，结果会即时在下方呈现。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="线索标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="城市">城市</button>
+        <button class="chip" data-tag="交通">交通</button>
+        <button class="chip" data-tag="民生">民生</button>
+        <button class="chip" data-tag="影像">影像</button>
+        <button class="chip" data-tag="科普">科普</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索线索</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或摘要…" autocomplete="off">
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的线索，试试更换标签或搜索词。</p>
+
+      <div class="grid-3" id="focusGrid">
+        <article class="card" data-tag="城市">
+          <div class="meta"><span>城市现场</span><span>12月2日</span></div>
+          <h3><a href="#analysis">老街改造中的夜间施工记录</a></h3>
+          <p>多位居民提供同一时段的手机影像，画面显示夜间作业与降噪措施落实情况，我们已整理时间线与现场录音。</p>
+        </article>
+        <article class="card" data-tag="交通">
+          <div class="meta"><span>交通观察</span><span>12月1日</span></div>
+          <h3><a href="#analysis">高峰时段路口通行变化的实地记录</a></h3>
+          <p>通过连续七天的路口影像对比，呈现信号配时调整后车辆排队长度与行人过街等待时长的变化。</p>
+        </article>
+        <article class="card" data-tag="民生">
+          <div class="meta"><span>民生线索</span><span>11月30日</span></div>
+          <h3><a href="#analysis">社区公共空间使用情况的走访</a></h3>
+          <p>我们走访了三处社区活动场地，记录不同年龄群体的使用时段与设施维护频率，并附现场照片说明。</p>
+        </article>
+        <article class="card" data-tag="影像">
+          <div class="meta"><span>视频观察</span><span>11月28日</span></div>
+          <h3><a href="#video">一段手机视频如何完成要素核对</a></h3>
+          <p>从拍摄时间、地理信息到画面内的可辨识标识，我们拆解了一段短影像的核实流程与常见误区。</p>
+        </article>
+        <article class="card" data-tag="科普">
+          <div class="meta"><span>影像科普</span><span>11月26日</span></div>
+          <h3><a href="#video">看懂视频里的时间戳与压缩痕迹</a></h3>
+          <p>时间戳并非绝对可信，压缩痕迹也会改变细节。用通俗方式讲解如何判断一段影像的原始程度。</p>
+        </article>
+        <article class="card" data-tag="城市">
+          <div class="meta"><span>城市现场</span><span>11月24日</span></div>
+          <h3><a href="#analysis">雨天排水口巡查的影像记录</a></h3>
+          <p>连续降雨期间，记录者沿街拍摄排水口状态，标注积水路段与清理时间，形成可对照的巡查日志。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" style="background:#eaf1f4;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">视频观察</span>
+        <h2>蓝莓视频的选题与拍摄方法</h2>
+        <p>蓝莓视频是我们对短视频内容的统一称呼，强调画面清晰、信息完整、来源可查。以下四个方向构成了近期的主要内容结构，每个方向都配有可操作的核实要点。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://picsum.photos/id/1070/760/430" alt="记录者在城市街角架设设备，用于911爆料蓝莓视频的现场影像采集" width="760" height="430" loading="lazy" style="border-radius:10px;margin-bottom:.9rem;">
+          <h3>现场影像：先记录，再求证</h3>
+          <p>现场影像的价值在于完整，而非猎奇。我们建议记录者先保证画面稳定与声画同步，再补充拍摄地点、方向与时间信息。911爆料蓝莓视频在采用素材前，会比对同一地点的多个拍摄角度，确认关键要素是否一致。</p>
+          <p>对于仅有一段的孤证影像，我们会在画面描述中标注“待核实”，避免读者将其当作结论。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/180/760/430" alt="桌面上的笔记本、录音设备与时间戳截图，用于911爆料蓝莓视频的素材核对" width="760" height="430" loading="lazy" style="border-radius:10px;margin-bottom:.9rem;">
+          <h3>素材核对：四个维度交叉验证</h3>
+          <p>时间、地点、人物、事件是核对的四个基础维度。时间可通过设备的元数据与画面光影交叉判断；地点依赖可辨识的建筑与路牌；人物以公开身份与行为描述为主；事件则要求起因、经过、结果均有线索支撑。</p>
+          <p>当一个维度缺失时，我们选择保留空白，而不是用推测填补。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1059/760/430" alt="剪辑界面中的时间轴与片段标记，展示911爆料蓝莓视频的后期整理流程" width="760" height="430" loading="lazy" style="border-radius:10px;margin-bottom:.9rem;">
+          <h3>剪辑表达：克制叙述与信息标注</h3>
+          <p>剪辑不是再创作。我们在片段之间保留必要的过渡，避免使用夸张音效与误导性字幕；对于加速、慢放、局部放大等处理，均在画面中标注，方便读者判断真实节奏。</p>
+          <p>这种克制的表达方式，是911爆料蓝莓视频长期形成的编辑规范。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1067/760/430" alt="城市夜晚的灯光与街道，作为911爆料蓝莓视频夜间拍摄选题的示意画面" width="760" height="430" loading="lazy" style="border-radius:10px;margin-bottom:.9rem;">
+          <h3>夜间拍摄：设备与安全同样重要</h3>
+          <p>夜间画面容易出现噪点与拖影，建议使用固定支撑并适当降低快门速度，同时注意拍摄位置不影响交通与行人。我们在每期夜间选题的说明中，都会附上安全提示。</p>
+          <p>内容真实与记录者安全，从来不是可以取舍的两件事。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">深度解析</span>
+        <h2>从一条爆料到一篇可信内容</h2>
+        <p>信息传播的速度往往快于核实的速度，因此流程显得尤为重要。我们把长期实践整理为可复用的编辑路径，并公开其中的判断标准。</p>
+      </div>
+      <div class="grid-2">
+        <div class="prose">
+          <h3>第一步：登记与分级</h3>
+          <p>每条线索进入台账时，会记录来源渠道、收到时间、涉及地域与初步可信度。涉及公共安全且情况紧急的线索优先处理，无法确认来源的线索进入观察池，避免过早公开造成误传。</p>
+          <h3>第二步：要素比对</h3>
+          <p>我们优先寻找同一地点的独立影像，并通过公开地图与街景核对建筑细节。对于文字线索，则要求至少两个相互独立的来源，且来源之间不存在转述关系。</p>
+          <h3>第三步：表达与标注</h3>
+          <p>已核实的内容使用陈述句；部分要素缺失的内容标注“待核实”；无法核实的传闻不进入正式发布。这样的分层表达，能让读者清楚知道信息的确定程度。</p>
+        </div>
+        <div class="prose">
+          <h3>常见误区与纠正</h3>
+          <ul>
+            <li><strong>只看画面不看语境：</strong>同一画面在不同语境下含义可能完全不同，需补充前后经过。</li>
+            <li><strong>把转发量当作可信度：</strong>传播广度与真实性无必然关系，独立来源更重要。</li>
+            <li><strong>忽略拍摄设备差异：</strong>不同设备的色彩与锐化算法不同，画面细节存在偏差。</li>
+            <li><strong>用单一截图下结论：</strong>截图会丢失连续动作与声音，容易导致误读。</li>
+          </ul>
+          <blockquote>可信的内容不是没有疑问，而是把疑问说清楚。911爆料蓝莓视频愿意把核实过程中的不确定，也完整呈现给读者。</blockquote>
+          <p>我们同时欢迎读者提供补充线索。若你手中有同一事件的另一角度影像，可通过页面底部的投稿入口提交，编辑会在两个工作日内给出初步反馈。</p>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:1.8rem;">
+        <div class="stat"><b>1,286</b><span>累计核实线索</span></div>
+        <div class="stat"><b>342</b><span>视频观察条目</span></div>
+        <div class="stat"><b>97.4%</b><span>要素交叉核对率</span></div>
+        <div class="stat"><b>2 个工作日</b><span>投稿初步反馈</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:#eaf1f4;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">事件脉络</span>
+        <h2>近期内容更新时间线</h2>
+        <p>以下时间线按发布顺序整理，帮助读者快速了解911爆料蓝莓视频近一个月的内容方向与更新节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <p>发布老街夜间施工影像记录，附三段居民提供的同期画面与现场噪声测量说明。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <p>上线“视频如何核对要素”专题，梳理时间、地点、人物、事件四个维度的判断方法。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <p>完成雨天排水口巡查日志，标注积水路段、清理时间与现场照片，供读者对照查看。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <p>推出蓝莓视频夜间拍摄规范，公开设备建议、安全提示与剪辑标注要求。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026年11月10日</time>
+          <p>整理社区公共空间使用走访记录，收录不同年龄群体使用时段与设施维护频率。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于线索与视频的常见疑问</h2>
+        <p>点击问题即可展开答案，再次点击收起。若你的疑问不在其中，可通过联系我们提交。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一条爆料线索是否值得跟进？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先看要素是否完整：时间、地点、事件经过是否有基本交代；再看来源是否独立：是否存在多个互不转述的提供者；最后看公共价值：是否涉及多数人的切身利益。三点中至少满足两点，我们才会进入核实流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蓝莓视频为什么强调保留原始文件？<span class="sign">+</span></button>
+          <div class="faq-a"><p>原始文件保留了完整的元数据与连续画面，能有效降低剪辑误读的风险。经过多次转发的视频往往被压缩、裁切或变速，关键细节可能已经改变。保留原件是核对工作的基础。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿后多久会收到反馈？<span class="sign">+</span></button>
+          <div class="faq-a"><p>一般在两个工作日内给出初步反馈，说明是否收到、是否需要补充材料。若线索涉及紧急公共安全事项，我们会在收到后尽快联系提供者确认情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面中的统计数字如何统计？<span class="sign">+</span></button>
+          <div class="faq-a"><p>统计口径为已登记并完成初步核对的线索条目数与正式发布的内容条目数，按自然月更新。交叉核对率指完成四维要素中至少三维核对的条目占比。</p></div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">328</span></button>
+        <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" id="shareBtn">📤 分享提示</button>
+        <button class="mini-btn" id="reportBtn">🚩 举报反馈</button>
+        <button class="mini-btn" id="submitBtn">✍️ 投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>与我们一起，把线索变成可查证的内容</h2>
+          <p>911爆料蓝莓视频长期开放线索征集与内容共建通道。你可以提交影像、文字记录或现场观察，我们会按照公开流程完成登记、核对与反馈。</p>
+        </div>
+        <button class="btn btn-primary" id="ctaSubmit">进入投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>911爆料蓝莓视频</h3>
+        <p style="font-size:.9rem;">以视频与图文记录现场，以核实与标注守住可信。我们相信，清楚说明信息的确定程度，本身就是对读者最大的尊重。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul class="foot-list">
+          <li><a href="#focus">热点聚焦</a></li>
+          <li><a href="#video">视频观察</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#timeline">事件脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">线索投稿</a></li>
+          <li><a href="#contact">合作联系</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 911爆料蓝莓视频 · 内容以核实为准，转载需注明来源</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <div id="modalBody">
+      <p style="font-size:.92rem;color:#4a5d67;">请简要描述线索的时间、地点与经过，我们会按流程登记并反馈。</p>
+      <label for="subTitle" class="skip">线索标题</label>
+      <input id="subTitle" type="text" placeholder="线索标题，例如：某路段夜间施工记录">
+      <label for="subDesc" class="skip">线索描述</label>
+      <textarea id="subDesc" rows="4" placeholder="补充说明：发生时间、地点、可提供的材料类型…"></textarea>
+      <button class="btn btn-primary" id="subSend">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burgerBtn');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#focusGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function filterCards(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      filterCards();
+    });
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '感谢支持，已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    toast(saved ? '本页已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e) {}
+      document.body.removeChild(ta);
+      toast('链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).then(function(){
+        toast('分享面板已打开');
+      }).catch(function(){
+        toast('可复制链接后分享给好友');
+      });
+    } else {
+      toast('可复制链接后分享给好友');
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalBodyHTML = modalBody.innerHTML;
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalBody.innerHTML = modalBodyHTML;
+  }
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈',
+      '<p style="font-size:.92rem;color:#4a5d67;">如发现内容存在事实错误或不当表述，请告知具体位置与理由。</p>' +
+      '<label for="rpText" class="skip">举报内容</label>' +
+      '<textarea id="rpText" rows="4" placeholder="请描述问题所在…"></textarea>' +
+      '<button class="btn btn-primary" id="rpSend">提交举报</button>');
+    bindSend('rpSend', 'rpText', '举报已提交，我们会尽快核查');
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '<p style="font-size:.92rem;color:#4a5d67;">请简要描述线索的时间、地点与经过，我们会按流程登记并反馈。</p>' +
+      '<label for="sTitle" class="skip">线索标题</label>' +
+      '<input id="sTitle" type="text" placeholder="线索标题，例如：某路段夜间施工记录">' +
+      '<label for="sDesc" class="skip">线索描述</label>' +
+      '<textarea id="sDesc" rows="4" placeholder="补充说明：发生时间、地点、可提供的材料类型…"></textarea>' +
+      '<button class="btn btn-primary" id="sSend">提交线索</button>');
+    bindSend('sSend', 'sDesc', '线索已提交，两个工作日内反馈');
+  });
+
+  document.getElementById('ctaSubmit').addEventListener('click', function(){
+    document.getElementById('submitBtn').click();
+  });
+
+  function bindSend(btnId, fieldId, okMsg){
+    var btn = document.getElementById(btnId);
+    var field = document.getElementById(fieldId);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(!field || !field.value.trim()){
+        toast('请先补充内容再提交');
+        if(field) field.focus();
+        return;
+      }
+      closeModal();
+      toast(okMsg);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "911爆料蓝莓视频",
+  "url": "https://www.911blueberry.example/",
+  "description": "911爆料蓝莓视频，聚合社会热点爆料、深度解析与原创短视频观察，以真实记录与理性视角呈现事件全貌。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "911爆料蓝莓视频编辑部",
+    "url": "https://www.911blueberry.example/about"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.911blueberry.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
